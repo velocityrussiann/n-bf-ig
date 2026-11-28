@@ -635,5 +635,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "032 - Heartbeat After Midnight.mp3",
+        "metadata": {
+            "title": "Heartbeat After Midnight \u2014 Midnight Club Hits | Neon Beats Factory (NBF)",
+            "description": "Feel the pulse ignite after midnight\u2014Heartbeat After Midnight is pure electric adrenaline for your darkest dancefloor dreams. Every drop hits like a spotlight, turning late nights into instant legends.\n\nFollow Neon Beats Factory (NBF) for daily EDM energy\u2014share this one with your crew and save it for the next time the bass needs to take over.",
+            "song_index": 30,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "crimson_flare",
+                "bgr": [
+                    60,
+                    20,
+                    255
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
