@@ -735,5 +735,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "037 - Where the Music Takes Us.mp3",
+        "metadata": {
+            "title": "Where The Music Takes Us \u2014 Festival Drop Neon Energy Neon Beats Factory (NBF)",
+            "description": "Turn up the neon\u2014\u201cWhere The Music Takes Us\u201d is a rush of festival-ready energy, built for late nights, big feelings, and lights that hit like a heartbeat. Let it lift you, drive you, and pull you straight into the moment.\nSave this one for your next session, share it with your squad, and follow Neon Beats Factory (NBF) for daily Reels that keep the dancefloor alive.",
+            "song_index": 35,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    10,
+                    132,
+                    255
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
