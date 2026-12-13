@@ -915,5 +915,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "046 - Before the Morning Finds Us.mp3",
+        "metadata": {
+            "title": "Before The Morning Finds Us \u2014 Festival Drop Neon Beats Factory (NBF)",
+            "description": "Before The Morning Finds Us is a midnight-chasing surge of energy\u2014built for glowing dance floors, late-night drives, and that \u201cone more song\u201d feeling. Let the rhythm take over and ride the rush until the lights change.\n\nFollow Neon Beats Factory (NBF) for daily drops, and share this track with your crew. Save it for your next pre-show warmup\u2014this one hits different.",
+            "song_index": 44,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    10,
+                    132
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
