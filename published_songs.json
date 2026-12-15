@@ -935,5 +935,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "047 - Midnight on the Balcony.mp3",
+        "metadata": {
+            "title": "Midnight On The Balcony \u2014 Bass Boosted Club Hits | Neon Beats Factory (NBF)",
+            "description": "Step into \u201cMidnight On The Balcony\u201d where glossy synths, late-night energy, and a dancefloor-ready pulse hit like a sudden streetlight glow. This track turns every pause into anticipation and every drop into pure momentum\u2014ready to carry you through the night.\n\nFollow Neon Beats Factory (NBF) for daily EDM Reels, and don\u2019t keep this vibe to yourself\u2014share it with your crew and save it for the next time you need a midnight boost.",
+            "song_index": 45,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    214,
+                    10
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
