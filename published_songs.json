@@ -995,5 +995,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "050 - Closer Than We Were.mp3",
+        "metadata": {
+            "title": "Closer Than We Were \u2014 Festival Drop Neon Beats Factory (NBF)",
+            "description": "Closer Than We Were pulls you into a high-voltage rush\u2014bright, emotional, and ready to ignite your next night out. Let the energy build, feel the pressure drop, and move like it\u2019s closer than ever.\n\nFollow Neon Beats Factory for daily EDM thrills, save this for your next playlist moment, and share it with your favorite dance partner.",
+            "song_index": 48,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    51,
+                    10
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
