@@ -1075,5 +1075,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "054 - We Were Never Meant to Stay.mp3",
+        "metadata": {
+            "title": "We Were Never Meant To Stay \u2014 Festival Drop Neon Beats Factory (NBF)",
+            "description": "A spark of rebellion for the dancefloor\u2014\"We Were Never Meant To Stay\" hits with relentless momentum, glowing synth energy, and a hook that refuses to let you go. Turn it up and let the night chase you back.\n\nFollow Neon Beats Factory for daily EDM Reels, then share this track with your crew and save it for your next drive, workout, or late-night set.",
+            "song_index": 52,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "hot_pink",
+                "bgr": [
+                    180,
+                    20,
+                    255
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
