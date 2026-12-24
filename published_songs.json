@@ -1135,5 +1135,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "057 - We Left the Lights On.mp3",
+        "metadata": {
+            "title": "We Left The Lights On \u2014 Festival Drop Neon Beats Factory (NBF)",
+            "description": "We Left The Lights On ignites the room with neon-ready energy, big heart, and a pulse that refuses to slow down. From the first hit to the final glow, this one\u2019s built for movement, lights-up nights, and unforgettable moments.\n\nFollow Neon Beats Factory for daily EDM heat\u2014then share it with your crew and save it for your next club mission.",
+            "song_index": 55,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "neon_purple",
+                "bgr": [
+                    255,
+                    30,
+                    160
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
