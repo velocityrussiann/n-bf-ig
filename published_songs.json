@@ -1215,5 +1215,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "061 - After the Rain Comes Gold.mp3",
+        "metadata": {
+            "title": "After The Rain Comes Gold \u2014 Festival Drop Neon Beats Factory (NBF)",
+            "description": "When the storm fades, this track turns the glow back on\u2014bright, euphoric, and built for instant lift. \u201cAfter The Rain Comes Gold\u201d hits like sunshine through neon skies, carrying you from the first beat to a full-body festival rush.\n\nFollow Neon Beats Factory for daily EDM energy, and share this one with your crew. Save it for your next night out\u2014let\u2019s make gold out of every mood.",
+            "song_index": 59,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    255,
+                    51,
+                    10
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
