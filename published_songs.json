@@ -1315,5 +1315,25 @@
             "instagram_uploaded": false,
             "instagram_result": null
         }
+    },
+    {
+        "song_name": "066 - Leave the Door Open.mp3",
+        "metadata": {
+            "title": "Leave The Door Open \u2014 Festival Drop Energy Neon Beats Factory (NBF)",
+            "description": "Step into a rush of neon energy with \u201cLeave The Door Open\u201d\u2014a hypnotic EDM groove built for midnight movement, big room vibes, and hands-up moments that hit the second the beat drops.\n\nFollow Neon Beats Factory for daily reel drops, share this track with your crew, and save it for your next late-night session.",
+            "song_index": 64,
+            "format": "mobile_1080x1920",
+            "destination": "instagram_reels",
+            "visualizer_color": {
+                "label": "artwork_dominant",
+                "bgr": [
+                    10,
+                    51,
+                    255
+                ]
+            },
+            "instagram_uploaded": false,
+            "instagram_result": null
+        }
     }
 ]
